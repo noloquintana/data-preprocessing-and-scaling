@@ -40,7 +40,7 @@ Manuel Quintana
 Ingeniero Civil Industrial  
 Certificación en Ciencia de Datos
 
-#Inglés
+# English
 # Data Preprocessing and Scaling
 
 This project presents a simple example of **data preprocessing** using Python and the **Scikit-Learn** library as part of a Machine Learning workflow.
